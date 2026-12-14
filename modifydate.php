@@ -176,7 +176,3 @@ class PlgSystemModifyDate extends CMSPlugin
 	}
 }
 ?>
-
-
-
-AI Mode response is ready
