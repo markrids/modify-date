@@ -2,12 +2,12 @@
 <extension type="plugin" group="system" method="upgrade">
 	<name>PLG_SYSTEM_MODIFYDATE</name>
 	<author>Mark</author>
-	<creationDate>Nov 2022</creationDate>
-	<copyright>(C) 2022 - web-eau.net</copyright>
+	<creationDate>Dec 2026</creationDate>
+	<copyright>(C) 2026 - ridsdale</copyright>
 	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
-	<authorEmail>daniel@web-eau.net</authorEmail>
-	<authorUrl>https://web-eau.net</authorUrl>
-	<version>1.2.0</version>
+	<authorEmail>webmaster@fencing.cymru</authorEmail>
+	<authorUrl>https://fencing.cymru</authorUrl>
+	<version>2.0.0</version>
 	<description>PLG_MODIFYDATE_XML_DESCRIPTION</description>
 	
 	<files>
